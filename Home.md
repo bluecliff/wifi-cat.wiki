@@ -1,4 +1,5 @@
-商业云wifi项目文档
+# 云wifi项目文档
+
 ### 工作日志
 * [[易昌安|yichangan]]
 * [[李双江|lishuangjiang]]
@@ -13,5 +14,8 @@
 ### 云端程序文档
 * [[yiroy-app目录结构|yiroy-app目录结构]]
 
+### 目标
+* [[server目标|1.0_server]]
+* [[gateway目标|gateway_1.0]]
 ### 文件
 * [**商用wifi项目白皮书**](operation/商用wifi项目白皮书.docx)
