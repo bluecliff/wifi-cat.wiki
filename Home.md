@@ -1,9 +1,7 @@
-## wifi-doc
 商业云wifi项目文档
-
 ### 工作日志
-* [[**易昌安**|yichangan]]
-* [**李双江**](log/lishuangjiang.md)
+* [[易昌安|yichangan]]
+* **[李双江|lishuangjiang)**
 
 ### 认证网关文档
 * [**网关配置文件**](doc/gateway/gateway_config.md)
