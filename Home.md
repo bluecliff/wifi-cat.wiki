@@ -2,7 +2,7 @@
 商业云wifi项目文档
 
 ### 工作日志
-* [[**易昌安**|log/yichangan.md]]
+* [[**易昌安**|yichangan]]
 * [**李双江**](log/lishuangjiang.md)
 
 ### 认证网关文档
