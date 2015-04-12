@@ -8,6 +8,7 @@
 * [[wificat配置文件|wificat_config]]
 * [[wificat认证过程|wificat_auth]]
 * [[wificat编译|wificat_compile]]
+* [[openWRT默认配置|openWRT默认配置]]
 ### server接口文档
 * [[用户认证接口文档|发送认证请求接口]]
 ### 数据库文档
