@@ -23,11 +23,16 @@ sudo apt-get update
 ```
 实际上是在package/feeds/中创建对应feeds的软链接。该步会下载对应feeds的源代码。可以在该步中指定安装部分feeds。
 
+然后执行：
+```
+make defconfig
+```
+
 接着，需要指定编译参数，执行
 ```
 make menuconfig
 ```
-在这一步中需要指定对应的编译参数，重要的时taget和subtarget。wr8305的target是Ralink RT288x/RT3xxx平台。ZBT-WR8305RT-1使用的时mtk的mt7620n cpu，所以subtaget指定为mt7620n。
+在这一步中需要指定对应的编译参数，重要的时taget和subtarget。wr8305的target是Ralink RT288x/RT3xxx平台。ZBT-WR8305RT-1使用的时mtk的mt7620n cpu，所以subtaget指定为mt7620。
 
 最后执行
 ```
@@ -44,7 +49,25 @@ wificat是运行在openWRT平台的，因此必须在目标平台对应的环境
 首先，下载我们的wificat源码，可以用git 直接clone下来。复制代码中的wificat/openwrt/wificat目录到 openwrt源代码
 的package目录下。拷贝的这个目录即wificat的feed。
 
-然后执行make defconfig完成自动加载feed。再运行make menuconfig，在选项Network-->Captive Portals下可以找到wificat，勾选为*表示和固件一起打包，勾选为M表示只编译，不合固件一起打包。执行make -V 99即可开始编译。完成后在bin/package目录下可以找到wificat软件包，传入路由器的openwrt系统中，即可安装。
+然后执行
+```make defconfig```
+
+完成自动加载feed。再运行
+```make menuconfig```
+
+在选项Network-->Captive Portals下可以找到wificat，勾选为*表示和固件一起打包，勾选为M表示只编译，不和固件一起打包。
+
+接着，把wificat代码库中的所有文件拷贝到
+```/openwrt/build_dir/target-mipsel_24kec+dsp_uClibc-0.9.33.2/wificat-0.1/```
+目录下。
+
+执行
+```make -V 99
+```
+开始编译。若单独编译固件，只需运行
+```make package/wificat/compile V=s```
+
+完成后在bin/package/base目录下可以找到wificat软件包，传入路由器的openwrt系统中，即可安装。
 
 ### developer wifi cat
 
