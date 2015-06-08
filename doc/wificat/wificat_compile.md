@@ -50,22 +50,31 @@ wificat是运行在openWRT平台的，因此必须在目标平台对应的环境
 的package目录下。拷贝的这个目录即wificat的feed。
 
 然后执行
-```make defconfig```
+```
+make defconfig
+```
 
 完成自动加载feed。再运行
-```make menuconfig```
+```
+make menuconfig
+```
 
 在选项Network-->Captive Portals下可以找到wificat，勾选为*表示和固件一起打包，勾选为M表示只编译，不和固件一起打包。
 
 接着，把wificat代码库中的所有文件拷贝到
-```/openwrt/build_dir/target-mipsel_24kec+dsp_uClibc-0.9.33.2/wificat-0.1/```
+```
+/openwrt/build_dir/target-mipsel_24kec+dsp_uClibc-0.9.33.2/wificat-0.1/
+```
 目录下。
 
 执行
-```make -V 99
+```
+make -V 99
 ```
 开始编译。若单独编译固件，只需运行
-```make package/wificat/compile V=s```
+```
+make package/wificat/compile V=s
+```
 
 完成后在bin/package/base目录下可以找到wificat软件包，传入路由器的openwrt系统中，即可安装。
 
