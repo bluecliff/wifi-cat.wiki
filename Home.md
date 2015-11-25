@@ -1,8 +1,6 @@
 # 云wifi项目文档
 
 ### 工作日志
-* [[羿昌安|yichangan]]
-* [[李双江|lishuangjiang]]
 
 ### wificat文档
 * [[wificat配置文件|wificat_config]]
@@ -25,4 +23,3 @@
 * [[wificat目标|wificat_1.0]]
 
 ### 文件
-* [**商用wifi项目白皮书**](operation/商用wifi项目白皮书.docx)
